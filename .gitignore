@@ -1,0 +1,15 @@
+# Visual Studio / MSBuild
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.ilk
+*.pdb
+*.obj
+*.tlog/
+*.log
+*.arx
+*.exp
+*.lib
+*.idb
